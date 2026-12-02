@@ -15,9 +15,11 @@ then plant character, then a tight line with its strongest word last):
 1. "Day seven. My leaves are filing for emancipation and the soil has
    started a support group." — funny, but it ends on the weak word "group"
    and spends its second clause on a second joke.
-2. "Seven days, no water, and my leaves have started writing their wills
+2. "Seven days, no water, and my leaves are writing their wills
    in dust." — PICKED: deadpan, no set-up, leaves and dust carry the
-   neglect, and it lands on "dust".
+   neglect, and it lands on "dust". Revised from "have started writing"
+   to "are writing": the present tense reads like a text sent right now,
+   and it drops two slack words.
 3. "You watered the succulent once and now I'm the one auditioning for a
    desert documentary." — the punchline is good, but the first clause is
    set-up and it borrows another plant to make its point.
@@ -38,7 +40,7 @@ TERMINAL_PUNCTUATION = ".!?"
 
 CANDIDATES = (
     "Day seven. My leaves are filing for emancipation and the soil has started a support group.",
-    "Seven days, no water, and my leaves have started writing their wills in dust.",
+    "Seven days, no water, and my leaves are writing their wills in dust.",
     "You watered the succulent once and now I'm the one auditioning for a desert documentary.",
     "The fern next door got watered twice. Twice. I'm over here turning into a bookmark.",
     "I counted: six sunsets, zero water, one owner who talks to me but never listens.",
